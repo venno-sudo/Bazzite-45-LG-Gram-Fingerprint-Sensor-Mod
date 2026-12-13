@@ -7,4 +7,5 @@ I place mine in the user directory in a folder labelled 'bin' and make it execut
 The script was created with the help of Lumo AI and used the following github repo's and discussions as a starting point:
 
 https://github.com/omacom/omarchy/discussions/5191
+
 https://github.com/navycrow/elan-fingerprint-linux#bazzite-and-other-fedora-atomic--immutable-systems
